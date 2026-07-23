@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght=0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bliss-cream: #FAF9F6;
+  --color-bliss-linen: #F4F1EA;
+  --color-bliss-clay: #1C1A17;
+  
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+html, body {
+  background-color: var(--color-bliss-cream);
+  color: var(--color-bliss-clay);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bliss-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: #E4E2DB;
+  border-radius: 3px;
+}
