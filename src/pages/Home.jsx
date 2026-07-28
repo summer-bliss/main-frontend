@@ -75,9 +75,9 @@ export default function Home({ setActivePage }) {
   ];
 
   const notes = [
-    { quote: "They didn't direct our wedding. They witnessed it. Every frame feels like a memory we'd already had, just returned to us.", name: "Subash & Malshi", place: "" },
-    { quote: "There's a stillness in their work. Nothing performed, nothing missed. Months later the gallery still makes us cry.", name: "Malaka & Kaveesha", place: "" },
-    { quote: "We handed them one instruction — be honest — and they gave us the truest record of that day we could imagine.", name: "Isuru & Tharindi", place: "" }
+    { quote: "They didn't direct our wedding. They witnessed it. Every frame feels like a memory we'd already had, just returned to us.", name: "Subash & Malshi"   },
+    { quote: "There's a stillness in their work. Nothing performed, nothing missed. Months later the gallery still makes us cry.", name: "Malaka & Kaveesha" },
+    { quote: "We handed them one instruction — be honest — and they gave us the truest record of that day we could imagine.", name: "Isuru & Tharindi" }
   ];
 
   // Automated Hero Image Transition Control Loop
