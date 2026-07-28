@@ -106,7 +106,7 @@ export default function Home({ setActivePage }) {
           {/* Left Column: Asymmetrical Typography & Action Blocks */}
           <motion.div style={{ y: textParallax }} className="lg:col-span-5 flex flex-col justify-center order-2 lg:order-1 mt-8 lg:mt-0">
             <span className="text-[10px] md:text-xs uppercase tracking-[0.4em] text-bliss-clay/50 block mb-6">
-              Summer Bliss Weddings — Est. 2016
+              Summer Bliss Weddings — Est. 2019
             </span>
 
             <h1 className="font-serif text-5xl md:text-6xl xl:text-7xl tracking-tight leading-[1.05] mb-8">
@@ -248,7 +248,7 @@ export default function Home({ setActivePage }) {
         <div className="max-w-7xl mx-auto">
           <div className="mb-24 text-center md:text-left max-w-xl">
             <span className="text-xs uppercase tracking-[0.3em] text-bliss-clay/40 block mb-4">Core Focus Fields</span>
-            <h2 className="font-serif text-4xl md:text-6xl tracking-tight">Preserving custom-tailored chapters.</h2>
+            <h2 className="font-serif text-4xl md:text-6xl tracking-tight">Preserving custom    tailored chapters.</h2>
           </div>
 
           <div className="flex flex-col gap-32">
@@ -314,7 +314,7 @@ export default function Home({ setActivePage }) {
               className="col-span-7 aspect-[4/5] bg-white overflow-hidden shadow-sm"
             >
               <img
-                src="https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&q=80&w=800"
+                src="https://res.cloudinary.com/dtscqhcop/image/upload/v1785253817/SBW_1286_xcr3it.jpg"
                 alt="Environmental landscape wedding setting crop"
                 className="w-full h-full object-cover grayscale-[20%]"
               />
@@ -327,7 +327,7 @@ export default function Home({ setActivePage }) {
               className="col-span-5 aspect-[3/4] bg-white overflow-hidden shadow-md mt-12"
             >
               <img
-                src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80&w=800"
+                src="https://res.cloudinary.com/dtscqhcop/image/upload/v1785253974/1_ovdcuu.jpg"
                 alt="Macro detail wedding texture crop"
                 className="w-full h-full object-cover grayscale-[5%]"
               />
