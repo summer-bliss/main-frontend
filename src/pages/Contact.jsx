@@ -92,7 +92,7 @@ export default function Contact() {
           className="lg:col-span-5 flex flex-col gap-10 bg-[#FAF9F6] p-8 md:p-12 border border-bliss-clay/10"
         >
           <div>
-            <h3 className="font-serif text-2xl mb-3 tracking-tight text-bliss-clay">Summer Bliss Studio</h3>
+            <h3 className="font-serif text-2xl mb-3 tracking-tight text-bliss-clay">Summer Bliss Weddings</h3>
             <p className="text-xs md:text-sm text-bliss-clay/70 font-normal leading-relaxed">
               We accept a strictly limited roster of commissions each season to ensure undivided focus on every archival story.
             </p>
@@ -101,16 +101,13 @@ export default function Contact() {
           <div className="flex flex-col gap-5 pt-6 border-t border-bliss-clay/15 text-xs uppercase tracking-widest text-bliss-clay font-medium">
             <div className="flex items-center gap-3">
               <Mail size={16} strokeWidth={1.5} className="text-bliss-clay/60" />
-              <span>studio@summerblissweddings.com</span>
+              <span>summerblisslk@gmail.com</span>
             </div>
             <div className="flex items-center gap-3">
               <Phone size={16} strokeWidth={1.5} className="text-bliss-clay/60" />
-              <span>+44 (0) 20 7946 0912</span>
+              <span> (+94) 77 916 8788</span>
             </div>
-            <div className="flex items-center gap-3">
-              <MapPin size={16} strokeWidth={1.5} className="text-bliss-clay/60" />
-              <span>London • Paris • Worldwide</span>
-            </div>
+            
             <div className="flex items-center gap-3">
               <Clock size={16} strokeWidth={1.5} className="text-bliss-clay/60" />
               <span>Responses within 24–48 hours</span>

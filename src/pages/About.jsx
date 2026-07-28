@@ -4,7 +4,7 @@ export default function About() {
   const values = [
     {
       title: "Unscripted Intimacy",
-      desc: "We avoid forced posing or artificial directions. Our focus remains fixed on the candid stillness between moments — quiet glances, unprompted laughter, and delicate touch."
+      desc: "We avoid forced posing or artificial directions. Our focus remains fixed on the candid stillness between moments quiet glances, unprompted laughter, and delicate touch."
     },
     {
       title: "Architectural Precision",
@@ -12,15 +12,15 @@ export default function About() {
     },
     {
       title: "Archival Permanence",
-      desc: "We color grade with restrained, true-to-life tones, ensuring your visual heirloom withstands shifting aesthetic trends for generations to come."
+      desc: "We color grade with restrained, true to life tones, ensuring your visual heirloom withstands shifting aesthetic trends for generations to come."
     }
   ];
 
   const stats = [
-    { label: "Years Documenting", value: "10+" },
-    { label: "Luxury Ceremonies", value: "220+" },
-    { label: "Global Destinations", value: "18" },
-    { label: "Published Editorials", value: "35" }
+    { label: "Years Documenting", value: "7+" },
+    { label: "Luxury Ceremonies", value: "200+" },
+    { label: "Clients", value: "8K+" },
+    { label: "Published Editorials", value: "200+" }
   ];
 
   return (
@@ -36,21 +36,22 @@ export default function About() {
           transition={{ duration: 0.9, ease: [0.25, 1, 0.5, 1] }}
           className="lg:col-span-5 relative"
         >
-          <div className="w-full aspect-[3/4] bg-[#F4F1EA] overflow-hidden relative shadow-md">
+          {/* Rounded Corners Applied to Container */}
+          <div className="w-full aspect-[3/4] bg-[#F4F1EA] overflow-hidden relative shadow-md rounded-2xl">
             <img 
-              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=1000" 
+              src="https://res.cloudinary.com/dtscqhcop/image/upload/v1785037462/MY_xvxmhd.jpg" 
               alt="Lead wedding photographer profile portrait" 
-              className="w-full h-full object-cover grayscale-[20%] hover:scale-105 transition-transform duration-1000 ease-out"
+              className="w-full h-full object-cover hover:scale-105 transition-transform duration-1000 ease-out"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
           </div>
 
-          {/* Floating Aesthetic Plate */}
+          {/* Floating Aesthetic Plate with Rounded Corners */}
           <motion.div 
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
-            className="absolute -bottom-6 -right-4 sm:-right-8 bg-[#FAF9F6] border border-[#1C1A17]/10 p-5 shadow-xl hidden sm:block max-w-[200px]"
+            className="absolute -bottom-6 -right-4 sm:-right-8 bg-[#FAF9F6] border border-[#1C1A17]/10 p-5 shadow-xl hidden sm:block max-w-[200px] rounded-2xl"
           >
             <p className="text-[9px] uppercase tracking-[0.25em] text-[#1C1A17]/40 mb-1">Creative Director</p>
             <p className="font-serif text-base italic text-[#1C1A17]/90 leading-tight">Summer Bliss Studio</p>
@@ -84,7 +85,7 @@ export default function About() {
             className="space-y-6 text-sm md:text-base text-[#1C1A17]/70 font-light leading-relaxed max-w-2xl"
           >
             <p>
-              Founded under the principle that luxury photography should feel effortless rather than orchestrated, Summer Bliss Weddings approaches every union as a distinct visual chronicle.
+              Founded by <span className="font-semibold text-[#1C1A17]">Dhanushka Prasad</span> under the principle that luxury photography should feel effortless rather than orchestrated, Summer Bliss Weddings approaches every union as a distinct visual chronicle.
             </p>
             <p>
               We blend the refined elegance of fine-art fashion editorial work with the raw, emotional authenticity of documentarian photojournalism. We move quietly through your celebration, capturing genuine intimacy without ever interrupting its natural flow.
@@ -95,8 +96,8 @@ export default function About() {
       </div>
 
       {/* SECTION 2: STATISTICAL METRICS BAR */}
-      <section className="py-16 border-y border-[#1C1A17]/10 mb-32 bg-[#FAF9F6]/50">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 text-center">
+      <section className="py-12 md:py-16 border-y border-[#1C1A17]/10 mb-32 bg-[#FAF9F6]/50 rounded-2xl px-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 items-center justify-center text-center">
           {stats.map((stat, i) => (
             <motion.div
               key={i}
@@ -104,10 +105,10 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="flex flex-col items-center"
+              className="flex flex-col items-center justify-center h-full"
             >
-              <span className="font-serif text-4xl md:text-5xl text-[#1C1A17] mb-2">{stat.value}</span>
-              <span className="text-[10px] md:text-xs uppercase tracking-widest text-[#1C1A17]/50">{stat.label}</span>
+              <span className="font-serif text-4xl md:text-5xl text-[#1C1A17] mb-2 leading-none">{stat.value}</span>
+              <span className="text-[10px] md:text-xs uppercase tracking-widest text-[#1C1A17]/60 font-medium">{stat.label}</span>
             </motion.div>
           ))}
         </div>
@@ -128,7 +129,7 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7, delay: i * 0.15 }}
-              className="interactive-card bg-[#FAF9F6] border border-[#1C1A17]/10 p-8 md:p-10 flex flex-col justify-between group hover:border-[#1C1A17] transition-colors duration-500"
+              className="interactive-card bg-[#FAF9F6] border border-[#1C1A17]/10 p-8 md:p-10 flex flex-col justify-between group hover:border-[#1C1A17] transition-colors duration-500 rounded-2xl"
             >
               <div>
                 <span className="font-serif text-xl italic text-[#1C1A17]/40 block mb-6">0{i+1}</span>
