@@ -62,14 +62,14 @@ export default function Home({ setActivePage }) {
       title: "The Wedding Editorial",
       subtitle: "A complete archival blueprint of your legacy.",
       desc: "Full-day luxury documentation focusing on raw emotion, grand architecture, structural portrait styling, and fine art candids.",
-      img: "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&q=80&w=1200",
+      img: "https://res.cloudinary.com/dtscqhcop/image/upload/v1785510261/SBW_7737.JPG_jlt4lq.jpg",
       align: "left"
     },
     {
       title: "Intimate Engagements",
       subtitle: "The prelude to a lifetime narrative.",
       desc: "Cinematic, editorial couple portrait sessions set in architectural or raw natural landscapes across the globe, focusing on your distinct alignment.",
-      img: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&q=80&w=1200",
+      img: "https://res.cloudinary.com/dtscqhcop/image/upload/v1785510159/2.JPG_nsb3vg.jpg",
       align: "right"
     }
   ];
